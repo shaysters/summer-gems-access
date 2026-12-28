@@ -2,7 +2,7 @@ The installer now finds the game by itself if you installed it with the itch app
 
 The mod itself plays the same as 0.9.0.
 
-If you already have the installer, just run it again: it offers to update itself.
+If the installer you have doesn't offer to update itself, download it once more; from then on it always asks.
 
 Download **SummerGemsAccessInstaller.exe** below and run it. You only need to download it once: it finds later versions by itself.
 
