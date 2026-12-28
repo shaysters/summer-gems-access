@@ -1,0 +1,14 @@
+{
+  "manifestVersion": 1,
+  "kind": "game",
+  "id": "summer-gems",
+  "name": "Summer Gems",
+  "detect": {
+    "markers": [
+      "SummerGems.exe"
+    ]
+  },
+  "userData": {
+    "windows": "${localLow}/DefaultCompany/SummerGems"
+  }
+}

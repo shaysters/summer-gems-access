@@ -1,0 +1,9 @@
+{
+  "mode": "single-mod",
+  "mod": "summer-gems-access",
+  "title": "Summer Gems Access Installer",
+  "registries": [
+    "github:shaysters/summer-gems-access"
+  ],
+  "lockRegistries": true
+}

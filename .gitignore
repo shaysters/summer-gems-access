@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+dist/
+*.zip
+# The game's own files and code: never in the repo.
+game-itch/
+testgame*/
+play/
+decompiled/
+dev-local/

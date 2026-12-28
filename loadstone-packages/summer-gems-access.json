@@ -1,0 +1,184 @@
+{
+  "manifestVersion": 3,
+  "id": "summer-gems-access",
+  "name": "Summer Gems Access",
+  "description": "Screen reader and braille accessibility for the game Summer Gems. Reads the letters, menus and gems, describes the places, people and silent scenes, lists what's around you on the beach, and guides you to it with sound and speech, with the keyboard or a controller, so that the whole game can be played without sight.",
+  "authors": [
+    "Shaysters",
+    "Claude"
+  ],
+  "game": "summer-gems",
+  "distributions": {
+    "steam": "untested",
+    "itch": "supported",
+    "standalone": "supported"
+  },
+  "dependencies": [
+    {
+      "id": "bepinex-5"
+    }
+  ],
+  "channels": {
+    "stable": {
+      "source": "release"
+    }
+  },
+  "install": [
+    {
+      "step": "ask",
+      "id": "layout",
+      "when": {
+        "not": {
+          "fileExists": "${gameDir}/BepInEx/config/SummerGemsAccess-*"
+        }
+      },
+      "prompt": "Which key layout? You can change it later in the mod's settings in the game (press m).",
+      "default": "standard",
+      "choices": [
+        {
+          "value": "standard",
+          "label": "Standard: Page Down and Page Up go through what's around you"
+        },
+        {
+          "value": "laptop",
+          "label": "Laptop: apostrophe and semicolon go through what's around you, for keyboards without Page Up, Page Down, Home and End"
+        }
+      ]
+    },
+    {
+      "step": "ask",
+      "id": "layoutAgain",
+      "when": {
+        "fileExists": "${gameDir}/BepInEx/config/SummerGemsAccess-*"
+      },
+      "prompt": "Which key layout? You can also change it in the mod's settings in the game (press m).",
+      "default": "keep",
+      "choices": [
+        {
+          "value": "keep",
+          "label": "Keep the layout you use now"
+        },
+        {
+          "value": "standard",
+          "label": "Standard: Page Down and Page Up go through what's around you"
+        },
+        {
+          "value": "laptop",
+          "label": "Laptop: apostrophe and semicolon go through what's around you, for keyboards without Page Up, Page Down, Home and End"
+        }
+      ]
+    },
+    {
+      "step": "extract-archive",
+      "routes": [
+        {
+          "from": "BepInEx/plugins/SummerGemsAccess/**",
+          "to": "${gameDir}/BepInEx/plugins/SummerGemsAccess"
+        },
+        {
+          "from": "SummerGemsAccess-README.md",
+          "to": "${gameDir}/SummerGemsAccess-README.md"
+        },
+        {
+          "from": "SummerGemsAccess-CHANGELOG.md",
+          "to": "${gameDir}/SummerGemsAccess-CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "step": "edit-json",
+      "when": {
+        "var": {
+          "layout": "standard"
+        }
+      },
+      "file": "${gameDir}/BepInEx/config/SummerGemsAccess-installer.json",
+      "createIfMissing": true,
+      "ops": [
+        {
+          "op": "set",
+          "path": "keyLayout",
+          "value": "standard"
+        }
+      ]
+    },
+    {
+      "step": "edit-json",
+      "when": {
+        "var": {
+          "layout": "laptop"
+        }
+      },
+      "file": "${gameDir}/BepInEx/config/SummerGemsAccess-installer.json",
+      "createIfMissing": true,
+      "ops": [
+        {
+          "op": "set",
+          "path": "keyLayout",
+          "value": "laptop"
+        }
+      ]
+    },
+    {
+      "step": "edit-json",
+      "when": {
+        "var": {
+          "layoutAgain": "standard"
+        }
+      },
+      "file": "${gameDir}/BepInEx/config/SummerGemsAccess-installer.json",
+      "createIfMissing": true,
+      "ops": [
+        {
+          "op": "set",
+          "path": "keyLayout",
+          "value": "standard"
+        }
+      ]
+    },
+    {
+      "step": "edit-json",
+      "when": {
+        "var": {
+          "layoutAgain": "laptop"
+        }
+      },
+      "file": "${gameDir}/BepInEx/config/SummerGemsAccess-installer.json",
+      "createIfMissing": true,
+      "ops": [
+        {
+          "op": "set",
+          "path": "keyLayout",
+          "value": "laptop"
+        }
+      ]
+    },
+    {
+      "step": "expect",
+      "checks": [
+        {
+          "fileExists": "${gameDir}/BepInEx/plugins/SummerGemsAccess/SummerGemsAccess.dll",
+          "message": "The download didn't contain the mod (no SummerGemsAccess.dll)."
+        },
+        {
+          "fileExists": "${gameDir}/BepInEx/plugins/SummerGemsAccess/x64/prism.dll",
+          "message": "The download didn't contain the speech library (no prism.dll)."
+        }
+      ]
+    }
+  ],
+  "packaging": {
+    "artifacts": [
+      {
+        "file": "../dist/SummerGemsAccess.zip"
+      }
+    ]
+  },
+  "launch": [
+    {
+      "step": "run",
+      "program": "${gameDir}/SummerGems.exe",
+      "cwd": "${gameDir}"
+    }
+  ]
+}
