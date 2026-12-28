@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.1
+
+- **Installer:** it now finds the game by itself if you installed it with the itch app or from another store, such as Steam, Epic, GOG or the Xbox app, or if you unpacked it in Downloads, Desktop, Documents or a Games folder.
+- The mod itself plays the same as 0.9.0.
+
 ## 0.9.0
 
 First version.

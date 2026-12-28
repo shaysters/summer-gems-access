@@ -12,7 +12,7 @@ namespace SummerGemsAccess
     {
         public const string Id = "shaysters.summergems.access";
         public const string Title = "Summer Gems Access";
-        public const string Version = "0.9.0";
+        public const string Version = "0.9.1";
 
         internal static ManualLogSource Log;
 

@@ -8,7 +8,7 @@ dotnet build src/SummerGemsAccess -c Release -p:GameDir="C:\path\to\SummerGems"
 
 This builds against the game's own DLLs and copies the result into `BepInEx\plugins\SummerGemsAccess` of that copy, where BepInEx 5 x64 is installed. Skip the copy with `-p:SkipDeploy=true`. The test tools are kept in the private development repository.
 
-`scripts/package-release.ps1` builds `dist/SummerGemsAccess.zip`; `.github/workflows/release.yml` adds the installer and publishes.
+`scripts/package-release.ps1` builds `dist/SummerGemsAccess.zip`; `.github/workflows/release.yml` adds the installer and publishes. The installer is Loadstone with `installer/loadstone.patch`, which finds copies from the itch app (`detect.itch.gameId`), from every other store (`detect.standalone.searchStores`) and unpacked zips (`detect.standalone.searchDownloads`). The patch raises Loadstone's version, so installers already downloaded update themselves.
 
 ## How it works
 

@@ -4,6 +4,13 @@
   "id": "summer-gems",
   "name": "Summer Gems",
   "detect": {
+    "itch": {
+      "gameId": 1069010
+    },
+    "standalone": {
+      "searchDownloads": true,
+      "searchStores": true
+    },
     "markers": [
       "SummerGems.exe"
     ]

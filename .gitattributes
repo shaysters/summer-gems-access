@@ -1,0 +1,2 @@
+# Applied to Loadstone's source as it is, so its line endings must not change.
+*.patch -text

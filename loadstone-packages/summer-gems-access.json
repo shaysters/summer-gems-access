@@ -10,6 +10,9 @@
   "game": "summer-gems",
   "distributions": {
     "steam": "untested",
+    "epic": "untested",
+    "gog": "untested",
+    "gamepass": "untested",
     "itch": "supported",
     "standalone": "supported"
   },

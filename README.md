@@ -11,14 +11,14 @@ You can play the whole game with the keyboard or a controller. You never need a 
 
 ## Requirements
 
-- Summer Gems for Windows, from the developers' [itch.io page](https://3ofcupsgames.itch.io/summer-gems). That's the version the mod was made and tested with. The mod doesn't need any store to run, so a copy from Steam or elsewhere should work too, but none was available for testing.
+- Summer Gems for Windows, from the developers' [itch.io page](https://3ofcupsgames.itch.io/summer-gems). That's the version the mod was made and tested with. The mod doesn't need any store to run, so a copy from Steam, Epic, GOG, the Xbox app or elsewhere should work too, but the game doesn't seem to be sold there, so none was available for testing.
 - A screen reader such as NVDA or JAWS (optional; without one, the mod uses Windows' built-in speech).
 
 ## Installing
 
 1. Unpack the game, if you haven't yet: extract `SummerGems.zip` to a folder of your choice. Close the game if it's running.
 2. Download **SummerGemsAccessInstaller.exe** from the [latest release](https://github.com/shaysters/summer-gems-access/releases/latest).
-3. Run it. Use the Browse button next to the game folder and choose the folder that contains `SummerGems.exe`. The zip has a folder inside it, so that's usually `SummerGems` inside the folder you unpacked to.
+3. Run it. It finds the game by itself if you installed it with the itch app or from another store, such as Steam, Epic, GOG or the Xbox app, or if you unpacked it in your Downloads, Desktop or Documents folder or in a folder called Games. If it says the game directory wasn't found, use the Browse button and choose the folder that contains `SummerGems.exe`. The zip has a folder inside it, so that's usually `SummerGems` inside the folder you unpacked to.
 4. Choose **Install**. You're asked which key layout you want: standard, or laptop for keyboards without Page Up and Page Down.
 5. Start the game as usual. You hear "Summer Gems" and what the title screen looks like.
 
@@ -166,7 +166,7 @@ This project was developed by [Shaysters](https://github.com/shaysters) with Cla
 
 Speech is provided by [Prism](https://github.com/ethindp/prism) by Ethin Probst, under the MPL-2.0 license. The license files are in `BepInEx\plugins\SummerGemsAccess\Prism`. The mod is loaded by [BepInEx](https://github.com/BepInEx/BepInEx).
 
-The list of what's around you follows the scanner of [Darkvision](https://github.com/bradjrenshaw/darkvision-wotr) by [Bradley Renshaw](https://github.com/bradjrenshaw). The installer is built with his [Loadstone](https://github.com/bradjrenshaw/loadstone).
+The list of what's around you follows the scanner of [Darkvision](https://github.com/bradjrenshaw/darkvision-wotr) by [Bradley Renshaw](https://github.com/bradjrenshaw). The installer is built with his [Loadstone](https://github.com/bradjrenshaw/loadstone), with an addition that finds games from itch.io and any other store.
 
 Summer Gems is made by 3 of Cups. This mod isn't affiliated with or endorsed by them, and contains none of the game's files.
 

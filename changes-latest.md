@@ -1,8 +1,8 @@
-First version of Summer Gems Access: play the whole game without sight, with the keyboard or a controller, and never a mouse.
+The installer now finds the game by itself if you installed it with the itch app or from another store, or if you unpacked it in your Downloads, Desktop or Documents folder or in a folder called Games. Before, you always had to choose the folder yourself.
 
-- Menus, gems and letters are read, and the beach, the people, the short films and the nights are described.
-- A list tells you what's around you, a guide leads you there by speech and sound, and auto-walk can do it for you.
-- So far the mod was only tested in silent runs and with simulated controllers, so please say on the Discord how it works for you.
+The mod itself plays the same as 0.9.0.
+
+If you already have the installer, just run it again: it offers to update itself.
 
 Download **SummerGemsAccessInstaller.exe** below and run it. You only need to download it once: it finds later versions by itself.
 
