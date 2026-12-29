@@ -38,7 +38,10 @@ The mod doesn't change any of the game's own files.
 
 You are Mara, an octopus girl, and you meet Leo, a frog boy, on holiday. Each day has the same parts.
 
-- **The beach:** find three gems. Page Down goes through them and says how far away they are and in which direction. Press g and the guide leads you to the one you heard last. When a gem is in reach, press Space. You hear what it looks like and what Mara thinks of it.
+- **The beach:** find three gems. When you pick one up, you hear what it looks like and what Mara thinks of it.
+  - Page Down: go through the gems. It says how far away they are and in which direction.
+  - g: the guide leads you to the one you heard last.
+  - Space: pick up a gem that is in reach.
 - **Your favourite:** after the third gem, choose the one you want to keep.
 - **A short film:** it plays by itself and is described.
 - **The letter:** Mara writes to Leo. Twice, you choose between two moods, and hear what she writes. Then choose Done.
@@ -105,7 +108,11 @@ The names are those of Xbox and PlayStation controllers. PlayStation 4 and 5 con
 
 ## Settings
 
-Press m. Up and Down choose a setting, Left and Right change it, Escape closes the list. The game is paused meanwhile.
+Press m to open the settings. The game is paused meanwhile.
+
+- Up and Down: choose a setting.
+- Left and Right: change it.
+- Escape: close the list.
 
 - **Describe what's seen when a scene or place begins:** on or off.
 - **Say the pictures in Mara and Leo's speech bubbles:** on or off.
