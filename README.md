@@ -170,6 +170,8 @@ The list of what's around you follows the scanner of [Darkvision](https://github
 
 Summer Gems is made by 3 of Cups. This mod isn't affiliated with or endorsed by them, and contains none of the game's files.
 
+The mod is under the [MIT license](https://github.com/shaysters/summer-gems-access/blob/main/LICENSE): you may use, change and share it, as long as the copyright notice and the license stay with it. Parts made by other people, such as Prism, keep their own licenses.
+
 ## For developers
 
 How the mod works and how to build it is in [DEVELOPING.md](https://github.com/shaysters/summer-gems-access/blob/main/DEVELOPING.md).
